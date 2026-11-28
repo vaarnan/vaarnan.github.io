@@ -12,7 +12,7 @@
   display: none;
 }
 
-#privates-coach-banner {
+#mentor-lion-banner {
   padding: 20px;
 }
 
@@ -173,7 +173,7 @@ body {
     display: inline-block;
   }
 
-  #privates-coach-banner {
+  #mentor-lion-banner {
     width: 240px;
   }
 
@@ -211,7 +211,7 @@ body {
     align-items: center;
   }
 
-  #privates-coach-banner {
+  #mentor-lion-banner {
     height: 4em;
   }
 
