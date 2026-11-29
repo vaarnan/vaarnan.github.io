@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1070" width="1000" height="1070" role="img" aria-labelledby="title desc">
+  <title id="title">The BOLD-R Framework Case Study</title>
+  <desc id="desc">A 3-minute executive behavioral interview case study structured with the BOLD-R framework: Bottom-line, Obstacle, Leadership, Delta, and Reflection. Created by vaarnan.com.</desc>
+
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 32px; font-weight: 800; fill: #0F172A; letter-spacing: -0.5px; }
+      .subtitle { font-size: 16px; font-weight: 400; fill: #475569; }
+      .badge-text { font-size: 13px; font-weight: 700; fill: #1E293B; letter-spacing: 0.6px; }
+      .bar-label { font-size: 13px; font-weight: 700; fill: #FFFFFF; text-anchor: middle; dominant-baseline: central; }
+      .tick-label { font-size: 12px; font-weight: 600; fill: #64748B; }
+      .letter { font-size: 28px; font-weight: 800; fill: #FFFFFF; text-anchor: middle; dominant-baseline: central; }
+      .step-title { font-size: 20px; font-weight: 700; fill: #0F172A; }
+      .step-quote { font-size: 15px; font-weight: 400; fill: #334155; }
+      .time-pill { font-size: 14px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+      .footer-tip { font-size: 13.5px; font-weight: 500; fill: #64748B; }
+      .attribution { font-size: 14px; font-weight: 700; fill: #0F172A; text-anchor: end; }
+      .attribution-muted { font-weight: 500; fill: #64748B; }
+    </style>
+
+    <clipPath id="timeline-clip">
+      <rect x="50" y="122" width="900" height="32" rx="8" />
+    </clipPath>
+
+    <clipPath id="avatar-clip">
+      <circle cx="935" cy="212" r="15" />
+    </clipPath>
+  </defs>
+
+
+  <rect x="1" y="1" width="998" height="1068" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" />
+
+
+  <text x="50" y="64" class="font-sans title">The BOLD-R Framework: Case Study</text>
+  <text x="50" y="92" class="font-sans subtitle">Framing a 3-minute story on priority trade-offs, reliability, and team retention</text>
+
+
+  <rect x="754" y="42" width="196" height="36" rx="18" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5" />
+  <text x="852" y="65" class="font-sans badge-text" text-anchor="middle">CASE STUDY · 3 MIN</text>
+
+
+  <g clip-path="url(#timeline-clip)">
+
+    <rect x="50" y="122" width="100" height="32" fill="#2563EB" />
+
+    <rect x="150" y="122" width="225" height="32" fill="#D97706" />
+
+    <rect x="375" y="122" width="375" height="32" fill="#0D9488" />
+
+    <rect x="750" y="122" width="125" height="32" fill="#7C3AED" />
+
+    <rect x="875" y="122" width="75" height="32" fill="#E11D48" />
+
+
+    <line x1="150" y1="122" x2="150" y2="154" stroke="#FFFFFF" stroke-width="2" />
+    <line x1="375" y1="122" x2="375" y2="154" stroke="#FFFFFF" stroke-width="2" />
+    <line x1="750" y1="122" x2="750" y2="154" stroke="#FFFFFF" stroke-width="2" />
+    <line x1="875" y1="122" x2="875" y2="154" stroke="#FFFFFF" stroke-width="2" />
+  </g>
+
+
+  <text x="100" y="138" class="font-sans bar-label">B · 20s</text>
+  <text x="262.5" y="138" class="font-sans bar-label">O · 45s</text>
+  <text x="562.5" y="138" class="font-sans bar-label">L · 75s (Core Focus)</text>
+  <text x="812.5" y="138" class="font-sans bar-label">D · 25s</text>
+  <text x="912.5" y="138" class="font-sans bar-label">R · 15s</text>
+
+
+  <line x1="50" y1="158" x2="50" y2="165" stroke="#94A3B8" stroke-width="1.5" />
+  <text x="50" y="179" class="font-sans tick-label" text-anchor="start">0:00</text>
+
+  <line x1="350" y1="158" x2="350" y2="165" stroke="#94A3B8" stroke-width="1.5" />
+  <text x="350" y="179" class="font-sans tick-label" text-anchor="middle">1:00</text>
+
+  <line x1="650" y1="158" x2="650" y2="165" stroke="#94A3B8" stroke-width="1.5" />
+  <text x="650" y="179" class="font-sans tick-label" text-anchor="middle">2:00</text>
+
+  <line x1="950" y1="158" x2="950" y2="165" stroke="#94A3B8" stroke-width="1.5" />
+  <text x="950" y="179" class="font-sans tick-label" text-anchor="end">3:00</text>
+
+
+  <line x1="50" y1="212" x2="680" y2="212" stroke="#E2E8F0" stroke-width="1.5" />
+
+<text x="910" y="217" class="font-sans attribution">
+    <tspan class="attribution-muted">Framework guide by </tspan> vaarnan.com
+  </text>
+
+  <g clip-path="url(#avatar-clip)">
+    <image href="data:image/jpeg;base64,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"
+           x="920" y="197" width="30" height="30"
+           preserveAspectRatio="xMidYMid slice" />
+  </g>
+  <circle cx="935" cy="212" r="15" fill="none" stroke="#CBD5E1" stroke-width="1.5" />
+
+
+  <g transform="translate(50, 242)">
+    <rect width="900" height="108" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5" />
+    <rect x="16" y="16" width="56" height="56" rx="10" fill="#2563EB" />
+    <text x="44" y="44" class="font-sans letter">B</text>
+    <text x="90" y="38" class="font-sans step-title">Bottom-line</text>
+    <rect x="774" y="16" width="110" height="30" rx="15" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.5" />
+    <text x="829" y="31" class="font-sans time-pill" fill="#1D4ED8">15 – 30s</text>
+    <text x="90" y="66" class="font-sans step-quote">
+      <tspan x="90" dy="0">“I cut my team’s on-call paging by 70% in a quarter, and it cost us three weeks of</tspan>
+      <tspan x="90" dy="22">feature work that I had to get from my director.”</tspan>
+    </text>
+  </g>
+
+
+  <g transform="translate(50, 364)">
+    <rect width="900" height="130" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.5" />
+    <rect x="16" y="16" width="56" height="56" rx="10" fill="#D97706" />
+    <text x="44" y="44" class="font-sans letter">O</text>
+    <text x="90" y="38" class="font-sans step-title">Obstacle</text>
+    <rect x="774" y="16" width="110" height="30" rx="15" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1.5" />
+    <text x="829" y="31" class="font-sans time-pill" fill="#B45309">30 – 60s</text>
+    <text x="90" y="66" class="font-sans step-quote">
+      <tspan x="90" dy="0">“Team of nine, ~40 pages a week, two of my strongest engineers quietly interviewing</tspan>
+      <tspan x="90" dy="22">elsewhere, and a partner integration with a date already announced. Fixing reliability</tspan>
+      <tspan x="90" dy="22">meant missing the date; keeping the date meant losing the people.”</tspan>
+    </text>
+  </g>
+
+
+  <g transform="translate(50, 508)">
+    <rect width="900" height="196" rx="12" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.5" />
+    <rect x="16" y="16" width="56" height="56" rx="10" fill="#0D9488" />
+    <text x="44" y="44" class="font-sans letter">L</text>
+    <text x="90" y="38" class="font-sans step-title">Leadership</text>
+    <rect x="774" y="16" width="110" height="30" rx="15" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.5" />
+    <text x="829" y="31" class="font-sans time-pill" fill="#0F766E">60 – 90s</text>
+    <text x="90" y="66" class="font-sans step-quote">
+      <tspan x="90" dy="0">“I used my 1:1s to find out what actually hurt — it wasn’t the volume, it was the 3am</tspan>
+      <tspan x="90" dy="22">pages no one could action. I pulled the data and found five alerts caused 80% of them.</tspan>
+      <tspan x="90" dy="22">I cut scope instead of a deadline slip: ship two of the three partner features, spend</tspan>
+      <tspan x="90" dy="22">three weeks on reliability. I made one of the engineers the reliability lead, because</tspan>
+      <tspan x="90" dy="22">she wanted scope and I wanted her to stay. We ran a weekly paging review that I chaired</tspan>
+      <tspan x="90" dy="22">myself so it didn’t quietly die.”</tspan>
+    </text>
+  </g>
+
+
+  <g transform="translate(50, 718)">
+    <rect width="900" height="130" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.5" />
+    <rect x="16" y="16" width="56" height="56" rx="10" fill="#7C3AED" />
+    <text x="44" y="44" class="font-sans letter">D</text>
+    <text x="90" y="38" class="font-sans step-title">Delta</text>
+    <rect x="774" y="16" width="110" height="30" rx="15" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.5" />
+    <text x="829" y="31" class="font-sans time-pill" fill="#6D28D9">20 – 30s</text>
+    <text x="90" y="66" class="font-sans step-quote">
+      <tspan x="90" dy="0">“Paging went from 40 a week to 11. Both engineers are still there, one is now a tech</tspan>
+      <tspan x="90" dy="22">lead. The partner launch slipped by a week, not a quarter. The paging review got picked</tspan>
+      <tspan x="90" dy="22">up by the other two teams in the org and is still running.”</tspan>
+    </text>
+  </g>
+
+
+  <g transform="translate(50, 862)">
+    <rect width="900" height="130" rx="12" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1.5" />
+    <rect x="16" y="16" width="56" height="56" rx="10" fill="#E11D48" />
+    <text x="44" y="44" class="font-sans letter">R</text>
+    <text x="90" y="38" class="font-sans step-title">Reflection</text>
+    <rect x="774" y="16" width="110" height="30" rx="15" fill="#FFFFFF" stroke="#FDA4AF" stroke-width="1.5" />
+    <text x="829" y="31" class="font-sans time-pill" fill="#BE123C">15 – 20s</text>
+    <text x="90" y="66" class="font-sans step-quote">
+      <tspan x="90" dy="0">“I shouldn’t have let the team get that close to burnout before intervening. We lacked</tspan>
+      <tspan x="90" dy="22">regular visibility into on-call health, which is why I turned the weekly paging review</tspan>
+      <tspan x="90" dy="22">into a permanent org-wide operating rhythm.”</tspan>
+    </text>
+  </g>
+
+
+  <line x1="50" y1="1014" x2="950" y2="1014" stroke="#E2E8F0" stroke-width="1.5" />
+  <text x="500" y="1044" class="font-sans footer-tip" text-anchor="middle">Tip: Notice how this centers on leadership decisions, trade-offs, and retention—not a chronological play-by-play.</text>
+</svg>
