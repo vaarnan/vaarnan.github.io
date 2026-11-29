@@ -314,6 +314,24 @@ main {
   text-align: center;
 }
 
+.sponsor {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: var(--space-xs);
+  color: var(--text-muted);
+}
+
+.sponsor:hover {
+  color: #db61a2;
+}
+
+.sponsor img {
+  width: 14px;
+  height: 14px;
+  flex: none;
+}
+
 /* --- 768px and up ---------------------------------------------------------- */
 
 @media (min-width: 768px) {
